@@ -1,0 +1,16 @@
+name: SurvivalPlus
+version: '1.0'
+main: me.server.survivalplus.SurvivalPlus
+api-version: '26.3'
+commands:
+  daily:
+    description: Ежедневная награда
+  sit:
+    description: Сесть
+  rtp:
+    description: Случайный телепорт
+  r:
+    description: Сказать по радио
+    usage: /r <текст>
+  menu:
+    description: Меню сервера

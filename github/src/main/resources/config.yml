@@ -1,0 +1,18 @@
+# Максимум брёвен за один раз
+tree-limit: 100
+# Награда /daily
+daily-material: DIAMOND
+daily-amount: 2
+# Показывать координаты смерти
+death-coords: false
+# Радиус /rtp
+rtp-radius: 2000
+# Зона вокруг острова: радиус от спавна, 0 = выключена
+zone-radius: 0
+# Невидимка
+invisible-one: true
+# Оформление (теги MiniMessage)
+motd: "<gold><bold>Сервер друзей</bold></gold><newline><gray>Выживание, тайны и радио"
+tab-header: "<gold><bold>Сервер друзей</bold></gold>"
+tab-footer: "<gray>/menu - меню сервера"
+menu-title: "Меню сервера"
