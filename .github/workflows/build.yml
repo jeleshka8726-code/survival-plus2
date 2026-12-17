@@ -1,0 +1,37 @@
+
+name: Build Vanilla Plus
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.8.1'
+
+      - name: Build plugin
+        working-directory: github
+        run: gradle build
+
+      - name: Upload plugin and resource pack
+        uses: actions/upload-artifact@v4
+        with:
+          name: Vanilla-Plus-Full
+          path: |
+            github/build/libs/*.jar
+            github/resourcepack.zip
